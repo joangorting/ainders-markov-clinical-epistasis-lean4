@@ -62,3 +62,7 @@ bash ../scripts/verify_all.sh /tmp/dk10_verify --clean-build
 ```
 
 This runs: Gate 0 (18/18 SHA-256 manifest, Lean-aware lexer hygiene scan, 9/9 locked Git dependency verification, and `formalization.yaml` schema + `submission_contract.py` validation), Gate 1 (fresh `lake --wfail build Solution` & `lake --wfail build`), Gate 2 (exact-set `#print axioms` on all 10 theorems), Gate 3 (`leanchecker --fresh -v Solution`), Gate 4 (isolated `Challenge`/`Solution` `leanexport`), Gate 5 (`nanoda_bin` with exact-set axiom verification), Gate 6 (`con-ron --verified`), Gate 7 (local unsandboxed `lake comparator` with `external_kernels={}`), and Gate 8 (`Fidelity.lean`, 7/7 hardened positive/negative controls including Gate 0 lexer and target-inventory regression tests, and post-run manifest + script/tool hash re-verification).
+
+## AI-Assisted Research & Verification Disclosure
+
+This work was conducted by **Anders Houlberg** (Research Lead, Ainders Math Lab, Copenhagen, Denmark) using Ainders Math Lab's AI-assisted mathematical research and formal-verification workflow, covering literature analysis, search-heuristic engineering, formalization, code synthesis, and independent multi-model adversarial review. Every mathematical claim and certificate in this repository is independently machine-checked by formal proof kernels and/or deterministic external verifiers, and the human author takes full responsibility for the release.
